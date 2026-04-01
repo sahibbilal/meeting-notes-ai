@@ -1,0 +1,19 @@
+# Audio Processing
+sounddevice>=0.4.6
+
+# Speech-to-Text
+faster-whisper>=1.0.0
+
+# Ollama Integration
+httpx>=0.26.0
+requests>=2.31.0
+
+# Export
+markdown>=3.5.0
+reportlab>=4.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Optional: PDF export with advanced features (requires GTK+ on Windows)
+# weasyprint>=60.0
